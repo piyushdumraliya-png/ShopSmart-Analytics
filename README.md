@@ -2,8 +2,7 @@
 
 E-commerce analytics dashboard with an AI chatbot.
 
-**Live demo:** https://github.com/piyushdumraliya-png/ShopSmart-Analytics
-
+**Live demo:**https://shopsmart-analytics-cjasjwpa47sv2nkn6nag3g.streamlit.app/
 ## Features
 - Sales, product, customer and inventory dashboards
 - SQL answers for business questions
