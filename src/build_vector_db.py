@@ -79,29 +79,14 @@ print("Total chunks:", len(all_chunks))
 
 
 # 5. Generate embeddings using Ollama
-def generate_embeddings(texts):
-
-    response = requests.post(
-        "http://localhost:11434/api/embed",
-        json={
-            "model": "nomic-embed-text",
-            "input": texts
-        },
-        timeout=120
-    )
-
-    response.raise_for_status()
-
-    return response.json()["embeddings"]
-
-
+from llm import embed as generate_embeddings
 # 6. Create ChromaDB
 client = chromadb.PersistentClient(
     path=str(CHROMA_PATH)
 )
 
 collection = client.get_or_create_collection(
-    name="shopsmart_policies"
+    name="shopsmart_gemini"
 )
 
 

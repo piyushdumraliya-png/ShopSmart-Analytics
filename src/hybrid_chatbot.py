@@ -1,4 +1,4 @@
-
+from llm import embed, generate
 import sqlite3
 import chromadb
 import requests
@@ -13,12 +13,6 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 
 DB_PATH = BASE_DIR / "database" / "ecommerce.db"
 CHROMA_PATH = BASE_DIR / "database" / "chroma_db"
-
-OLLAMA_URL = "http://localhost:11434"
-
-LLM_MODEL = "qwen2.5:3b"
-EMBEDDING_MODEL = "nomic-embed-text"
-
 
 # =====================================
 # 2. DATABASE CONNECTION
@@ -38,7 +32,7 @@ client = chromadb.PersistentClient(
 )
 
 collection = client.get_collection(
-    name="shopsmart_policies"
+    name="shopsmart_gemini"
 )
 
 print("SQLite and ChromaDB connected!")
@@ -407,6 +401,10 @@ def sql_analytics(question):
                     for word in search_words
                 )
             ]
+                   
+        codes = [w.strip("?.,") for w in q.split() if any(c.isdigit() for c in w)]
+        matched_products = [n for n in matched_products
+                            if all(c in n.lower() for c in codes)]
 
         if matched_products:
 
@@ -504,18 +502,7 @@ def sql_analytics(question):
 
 def create_embedding(question):
 
-    response = requests.post(
-        f"{OLLAMA_URL}/api/embed",
-        json={
-            "model": EMBEDDING_MODEL,
-            "input": question
-        },
-        timeout=120
-    )
-
-    response.raise_for_status()
-
-    return response.json()["embeddings"][0]
+    return embed([question])[0]
 
 
 def retrieve_policy(question):
@@ -571,19 +558,7 @@ QUESTION:
 ANSWER:
 """
 
-    response = requests.post(
-        f"{OLLAMA_URL}/api/generate",
-        json={
-            "model": LLM_MODEL,
-            "prompt": prompt,
-            "stream": False
-        },
-        timeout=180
-    )
-
-    response.raise_for_status()
-
-    return response.json()["response"]
+    return generate(prompt)
 
 
 
@@ -735,7 +710,7 @@ if __name__ == "__main__":
                     print(source)
 
         except requests.RequestException as error:
-            print("Ollama API error:", error)
+            print("AI API error:", error)
 
         except Exception as error:
             print("System error:", error)

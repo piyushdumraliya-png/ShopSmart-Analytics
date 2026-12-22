@@ -4,6 +4,13 @@ from pathlib import Path
 BASE_DIR = Path(__file__).resolve().parent
 sys.path.append(str(BASE_DIR / "src"))
 
+import subprocess
+ready = BASE_DIR / "database" / "ready.txt"
+if not ready.exists():
+    for script in ["database_setup.py", "build_vector_db.py"]:
+        subprocess.run([sys.executable, str(BASE_DIR / "src" / script)], check=True)
+    ready.write_text("ok")
+
 from hybrid_chatbot import ask_shopsmart
 import streamlit as st
 import pandas as pd
