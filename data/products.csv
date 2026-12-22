@@ -1,0 +1,101 @@
+product_id,product_name,category,price,stock
+1,Samsung Galaxy S24,Electronics,97696,70
+2,HP Laptop,Electronics,18789,188
+3,Samsung Galaxy S24,Accessories,97580,139
+4,Samsung Galaxy S24,Accessories,55802,8
+5,iPhone 15,Electronics,29157,59
+6,Boat Earbuds,Accessories,3978,143
+7,HP Laptop,Accessories,85681,179
+8,Boat Earbuds,Fashion,29393,114
+9,Canon Camera,Fashion,1351,194
+10,Dell Laptop,Accessories,55892,87
+11,Nike Shoes,Electronics,28721,195
+12,Adidas Shoes,Electronics,12656,97
+13,Samsung Galaxy S24,Fashion,45582,154
+14,Nike Shoes,Electronics,96147,117
+15,Boat Earbuds,Electronics,50115,20
+16,Boat Earbuds,Fashion,82897,158
+17,Adidas Shoes,Accessories,25703,180
+18,Samsung Galaxy S24,Electronics,87173,58
+19,Nike Shoes,Electronics,31012,25
+20,Sony Headphones,Fashion,59929,162
+21,Adidas Shoes,Electronics,49020,90
+22,HP Laptop,Accessories,35493,179
+23,Samsung Galaxy S24,Accessories,83727,43
+24,Boat Earbuds,Accessories,32587,41
+25,Apple Watch,Fashion,35882,163
+26,Boat Earbuds,Electronics,90233,83
+27,iPhone 15,Electronics,4707,80
+28,Sony Headphones,Fashion,9175,54
+29,Canon Camera,Accessories,41745,54
+30,Apple Watch,Fashion,84759,117
+31,Dell Laptop,Fashion,18801,63
+32,Boat Earbuds,Accessories,34938,191
+33,Canon Camera,Fashion,76984,102
+34,Adidas Shoes,Electronics,18631,130
+35,Apple Watch,Electronics,99561,12
+36,Samsung Galaxy S24,Electronics,82740,40
+37,Sony Headphones,Accessories,8826,98
+38,Sony Headphones,Accessories,61848,135
+39,Nike Shoes,Accessories,2004,174
+40,Samsung Galaxy S24,Accessories,70881,192
+41,Nike Shoes,Accessories,45087,28
+42,Nike Shoes,Fashion,21230,116
+43,iPhone 15,Accessories,94829,67
+44,Boat Earbuds,Electronics,67042,27
+45,Nike Shoes,Accessories,67040,155
+46,HP Laptop,Electronics,49509,195
+47,Dell Laptop,Accessories,70014,0
+48,Canon Camera,Fashion,64542,4
+49,Samsung Galaxy S24,Fashion,40806,61
+50,iPhone 15,Electronics,74864,20
+51,Samsung Galaxy S24,Accessories,64199,17
+52,Boat Earbuds,Electronics,17328,168
+53,Apple Watch,Accessories,22143,67
+54,Boat Earbuds,Accessories,55961,54
+55,Boat Earbuds,Accessories,90922,51
+56,Nike Shoes,Fashion,88539,166
+57,Adidas Shoes,Fashion,68339,115
+58,Samsung Galaxy S24,Electronics,29951,16
+59,Adidas Shoes,Electronics,77610,141
+60,HP Laptop,Accessories,29364,1
+61,Samsung Galaxy S24,Accessories,83219,15
+62,HP Laptop,Electronics,4617,84
+63,Samsung Galaxy S24,Accessories,31695,71
+64,Apple Watch,Electronics,71178,33
+65,Canon Camera,Accessories,62453,62
+66,Apple Watch,Fashion,25457,24
+67,Samsung Galaxy S24,Accessories,56998,90
+68,Sony Headphones,Fashion,61713,186
+69,iPhone 15,Accessories,86149,165
+70,Samsung Galaxy S24,Electronics,53272,186
+71,Adidas Shoes,Electronics,33091,49
+72,HP Laptop,Accessories,59300,35
+73,Sony Headphones,Electronics,37009,118
+74,HP Laptop,Electronics,58582,140
+75,Samsung Galaxy S24,Electronics,85977,138
+76,iPhone 15,Electronics,99271,60
+77,Dell Laptop,Fashion,64153,123
+78,HP Laptop,Fashion,8185,42
+79,Sony Headphones,Electronics,51673,67
+80,Apple Watch,Fashion,55944,178
+81,Boat Earbuds,Accessories,94663,124
+82,Dell Laptop,Electronics,39390,55
+83,iPhone 15,Accessories,96934,138
+84,iPhone 15,Accessories,41604,14
+85,iPhone 15,Accessories,62993,128
+86,Boat Earbuds,Electronics,7955,130
+87,Samsung Galaxy S24,Electronics,9481,152
+88,Samsung Galaxy S24,Accessories,31328,103
+89,Samsung Galaxy S24,Accessories,32771,148
+90,Canon Camera,Electronics,81683,20
+91,Sony Headphones,Accessories,77003,144
+92,Boat Earbuds,Fashion,34679,52
+93,Adidas Shoes,Electronics,35314,101
+94,Dell Laptop,Accessories,85107,76
+95,Apple Watch,Fashion,99048,18
+96,iPhone 15,Fashion,81916,144
+97,Samsung Galaxy S24,Electronics,70968,54
+98,Boat Earbuds,Fashion,17861,89
+99,Samsung Galaxy S24,Electronics,48934,72
+100,Dell Laptop,Fashion,71700,180
